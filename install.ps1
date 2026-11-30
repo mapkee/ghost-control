@@ -15,6 +15,7 @@ New-Item -ItemType Directory -Force -Path $destination | Out-Null
 foreach ($file in @('GhostControl.exe', 'ViGEmClient.dll', 'GhostControl.ico', 'THIRD-PARTY-NOTICES.txt')) {
     Copy-Item -LiteralPath (Join-Path $PSScriptRoot $file) -Destination $destination -Force
 }
+Copy-Item -LiteralPath (Join-Path $PSScriptRoot "GhostControl.ico") -Destination (Join-Path $destination "GhostControl-shell.ico") -Force
 $exe = Join-Path $destination 'GhostControl.exe'
 $runKey = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Run'
 New-ItemProperty -Path $runKey -Name GhostControl -Value ('"' + $exe + '" --minimized') -PropertyType String -Force | Out-Null
@@ -23,7 +24,7 @@ foreach ($folder in @([Environment]::GetFolderPath('DesktopDirectory'), [Environ
     $shortcut = $shortcutShell.CreateShortcut((Join-Path $folder 'Ghost Control.lnk'))
     $shortcut.TargetPath = $exe
     $shortcut.WorkingDirectory = $destination
-    $shortcut.IconLocation = (Join-Path $destination "GhostControl.ico")
+    $shortcut.IconLocation = (Join-Path $destination "GhostControl-shell.ico")
     $shortcut.Description = 'Magic Ghost P4: Xbox-режим, подсветка, диагностика'
     $shortcut.Save()
 }
