@@ -19,17 +19,17 @@ Ghost Control — программа для настройки геймпада 
 
 ## Приложение
 
-![Актуальный интерфейс Ghost Control: Magic Ghost P4 по Bluetooth, Xbox-режим и отдельные мёртвые зоны стиков](docs/controller-glass-1b42caff.png)
+![Актуальный интерфейс Ghost Control: Magic Ghost P4 по Bluetooth, Xbox-режим и отдельные мёртвые зоны стиков](docs/app-window-cropped-cbdf8eac.png)
 
 Реальный интерфейс с подключённым контроллером. В настройках доступны светлая и тёмная темы и прозрачность окна до 15%.
 
-## Вживую
+## Мой сетап
 
 <div align="center">
 
 <img src="docs/ghost-control-in-use-ce207d5d.jpg" width="520" alt="Ghost Control на игровом мониторе и геймпад с фиолетовой подсветкой" />
 
-<sub>Приложение на реальном игровом ПК — рядом с геймпадом.</sub>
+<sub>Мой сетап: Magic Ghost P4 и Ghost Control в деле.</sub>
 
 </div>
 
