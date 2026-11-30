@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" width="100%" alt="Ghost Control — Magic Ghost P4 controller utility for Windows: Xbox XInput, RGB lightbar, stick tuning and soft rumble" />
+<img src="docs/banner-glass-82d4bfc9.svg" width="100%" alt="Ghost Control — Magic Ghost P4 controller utility for Windows: Xbox XInput, RGB lightbar, stick tuning and soft rumble" />
 
 # Ghost Control
 
@@ -19,7 +19,7 @@ Ghost Control — программа для настройки геймпада 
 
 ## Приложение
 
-![Актуальный интерфейс Ghost Control: Magic Ghost P4 по Bluetooth, Xbox-режим и отдельные мёртвые зоны стиков](docs/screenshot-controller.png)
+![Актуальный интерфейс Ghost Control: Magic Ghost P4 по Bluetooth, Xbox-режим и отдельные мёртвые зоны стиков](docs/controller-glass-613c3662.png)
 
 Реальный интерфейс с подключённым контроллером. В настройках доступны светлая и тёмная темы и прозрачность окна до 15%.
 

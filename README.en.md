@@ -4,7 +4,7 @@
 
 Ghost Control is a small Windows companion for **Magic Ghost Model P4 Wireless Controller** and supported **DS4-compatible gamepads**. It translates controller input into a virtual **Xbox 360 / XInput** device through ViGEmBus.
 
-![Ghost Control Windows gamepad utility with Xbox mode and independent stick deadzones](docs/screenshot-controller.png)
+![Ghost Control Windows gamepad utility with Xbox mode and independent stick deadzones](docs/controller-glass-613c3662.png)
 
 ## Features
 
