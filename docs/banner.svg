@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+<defs><linearGradient id="bg"><stop stop-color="#171a2a"/><stop offset="1" stop-color="#30204d"/></linearGradient><linearGradient id="accent"><stop stop-color="#8471ff"/><stop offset="1" stop-color="#c890ff"/></linearGradient></defs>
+<rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+<circle cx="1010" cy="180" r="120" fill="none" stroke="#7961a4" stroke-opacity=".25"/>
+<circle cx="1010" cy="180" r="155" fill="none" stroke="#7961a4" stroke-opacity=".15"/>
+<path d="M944 133 Q1010 100 1076 133 L1110 222 Q1112 258 1080 246 L1047 219 H973 L940 246 Q908 258 910 222Z" fill="url(#accent)"/>
+<path d="M946 173h36m-18-18v36" stroke="white" stroke-width="8" stroke-linecap="round"/>
+<circle cx="1057" cy="162" r="7" fill="white"/><circle cx="1075" cy="182" r="7" fill="white"/>
+<text x="70" y="95" font-family="Segoe UI,Arial,sans-serif" font-size="16" letter-spacing="5" fill="#b9a2ff">P4 CONTROLLER COMPANION</text>
+<text x="66" y="175" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="700" fill="white">GHOST CONTROL</text>
+<text x="70" y="220" font-family="Segoe UI,Arial,sans-serif" font-size="25" fill="#b9b6cd">Your P4. Your rules.</text>
+<text x="70" y="298" font-family="Segoe UI,Arial,sans-serif" font-size="17" fill="#bba5ff">XBOX MODE  /  LIGHTBAR  /  STICK TUNING  /  RUMBLE</text>
+</svg>

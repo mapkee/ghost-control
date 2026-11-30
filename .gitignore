@@ -1,0 +1,8 @@
+lib/
+*.exe
+diagnostic.txt
+self-test.txt
+*.log
+dist/
+settings.txt
+README.txt
