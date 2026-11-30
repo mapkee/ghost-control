@@ -2,11 +2,13 @@
 
 <img src="docs/banner.svg" width="880" alt="Ghost Control — Your P4. Your rules." />
 
-### Твой P4. Обычная установка. Понятное управление.
+# Ghost Control — Magic Ghost P4 Controller for Windows
+
+Твой P4. Обычная установка. Понятное управление.
 
 ![Platform](https://img.shields.io/badge/Windows-x64-7275ff?style=flat-square)
 ![Runtime](https://img.shields.io/badge/.NET_Framework-4.x-44465d?style=flat-square)
-![Version](https://img.shields.io/badge/version-1.2-9c79ff?style=flat-square)
+![Version](https://img.shields.io/github/v/release/mapkee/ghost-control?color=9c79ff&style=flat-square)
 
 <img src="docs/icon.png" width="72" alt="Ghost Control icon" />
 
@@ -15,6 +17,16 @@ Xbox-режим · RGB · Настройка стиков · Вибрация
 </div>
 
 Ghost Control — простая утилита для Magic Ghost P4: переводит ввод DS4-совместимого контроллера в виртуальный Xbox 360 для Windows-игр. Интерфейс на русском, настройки сохраняются локально, приложение сворачивается в трей.
+
+**English:** Ghost Control is a Windows gamepad utility for Magic Ghost P4 and supported DS4-compatible controllers. It provides an Xbox 360 / XInput bridge through ViGEmBus, RGB lightbar control, stick deadzone and inversion settings, rumble tests, Bluetooth / USB reconnection, and startup in the system tray. Russian interface. Hardware compatibility varies by controller revision.
+
+[Download Windows installer](https://github.com/mapkee/ghost-control/releases/latest) · [Установка и первый запуск](#быстрый-старт) · [Проблемы и предложения](https://github.com/mapkee/ghost-control/issues)
+
+## Скриншот приложения
+
+![Ghost Control для Magic Ghost P4 на Windows: Xbox-режим, проверка стиков и настройка мёртвой зоны](docs/screenshot-controller.png)
+
+Реальный интерфейс приложения с подключённым Magic Ghost P4 по Bluetooth.
 
 ## Что умеет
 
@@ -84,3 +96,21 @@ Ghost Control — простая утилита для Magic Ghost P4: пере�
 При отсутствии команд игры включён явно обозначенный отклик на R2. Он работает только в активном окне Fortnite и не воспроизводит штатные эффекты попаданий или окружения. Его можно отключить на странице «Вибрация». Непрерывный режим имеет приоритет над игровыми эффектами и запасным режимом.
 
 Исправлены пустые страницы навигации. Вкладка прошивки и тест моторов на странице подсветки удалены. Иконка содержит размеры 16–256 пикселей для Windows Shell, трея и панели задач.
+
+## Частые вопросы
+
+### Windows видит геймпад P4, а игра не видит — что проверить?
+
+Ghost Control переводит ввод поддерживаемого DS4-совместимого геймпада в виртуальный Xbox 360 / XInput. Проверь Xbox-режим и останови другие эмуляторы контроллера. Поддержка конкретной игры зависит также от её настроек.
+
+### Как изменить цвет подсветки Magic Ghost P4 на ПК?
+
+На странице «Подсветка» выбери готовый цвет или собственный RGB. Для совместимого контроллера цвет сохраняется и отправляется после подключения; перепрошивка не требуется.
+
+### Можно ли настроить вибрацию и мёртвую зону джойстика?
+
+Да: доступны мёртвая зона стиков, отдельная инверсия правого X/Y, тест моторов и непрерывная вибрация с регулировкой силы. Для Fortnite предусмотрен отдельно обозначенный запасной отклик на R2.
+
+### Это замена DS4Windows или XOutput для любого контроллера?
+
+Это небольшая утилита прежде всего для Magic Ghost P4 и перечисленных выше идентификаторов DS4. Совместимость со всеми устройствами, поддерживаемыми DS4Windows или XOutput, не заявляется.
