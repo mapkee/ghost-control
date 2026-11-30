@@ -1,0 +1,34 @@
+name: Ошибка / Bug report
+description: Проблема с контроллером или приложением
+title: '[Bug] '
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Версия Ghost Control / App version
+    validations:
+      required: true
+  - type: input
+    id: controller
+    attributes:
+      label: Модель геймпада и подключение / Controller and connection
+      description: Укажи модель и тип подключения — Bluetooth или USB.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Шаги воспроизведения / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Ожидаемое и фактическое поведение / Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Дополнительно / Additional context
+      description: Версия Windows, игра, другие эмуляторы. Перед публикацией диагностики удали личные данные и путь устройства.
