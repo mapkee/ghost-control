@@ -6,6 +6,16 @@ Ghost Control is a small Windows companion for **Magic Ghost Model P4 Wireless C
 
 ![Ghost Control Windows gamepad utility with Xbox mode and independent stick deadzones](docs/controller-glass-1b42caff.png)
 
+## In the real world
+
+<div align="center">
+
+<img src="docs/ghost-control-in-use-ce207d5d.jpg" width="520" alt="Ghost Control running on a gaming PC beside a controller with a purple lightbar" />
+
+<sub>Ghost Control on a real gaming setup.</sub>
+
+</div>
+
 ## Features
 
 - Xbox 360 / XInput mapping for buttons, sticks and analog triggers.
